@@ -60,23 +60,31 @@ The system identifies **Cars**, **Trucks**, and **Bikers**, maintains unique obj
 ## 🏗️ Project Architecture
 
 ```
-Vehicle-Detection-AI/
+Vehicle-Detection-System/
+│
+├── demo/
+│   └── demo.mp4
+│
+├── screenshots/
+│   ├── home_page.png
+│   ├── detection_and_dashboard.png
+│   └── csv_report.png
 │
 ├── src/
+│   ├── assets/
 │   ├── components/
-│   │   ├── Dashboard.jsx
-│   │   ├── VideoAnalyzer.jsx
-│   │   └── StatsPanel.jsx
-│   │
+│   ├── styles/
 │   ├── utils/
-│   │   └── tracker.js
-│   │
 │   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
 │   └── main.jsx
 │
 ├── public/
+├── .gitignore
 ├── README.md
-└── package.json
+├── package.json
+└── vite.config.js
 ```
 
 ---
